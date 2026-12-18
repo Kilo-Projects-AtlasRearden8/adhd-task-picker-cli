@@ -4,7 +4,7 @@
 
 `adhd-task-picker-cli` — a tiny local-first Python CLI that picks **one** next task
 from a todo list based on your energy level and time available, for low-energy and
-ADHD days.
+ADHD days when a long list leads to staring and doing nothing.
 
 Files:
 - `picker.py` — CLI: `add`, `next`, `list`, `done`. Tasks stored in local JSON
@@ -14,6 +14,7 @@ Files:
 - `README.md` — Usage section with copy-paste commands, credits Asdale Dynamics, LLC.
 - `LICENSE` — MIT, Copyright (c) 2026 Asdale Dynamics, LLC.
 - `idea.md` — quality-gate problem statement with VERDICT: BUILD.
+- `STATUS.md` — this file.
 
 ## How to run
 
@@ -29,8 +30,8 @@ python picker.py done 1
 
 - `python -m unittest discover`: 10 tests, OK
 - `python -m pytest`: 10 passed
-- CLI smoke test: add/list/next all work; `next --energy low --minutes 20` returned
-  a low-energy task fitting 20 minutes (`3: Laundry (low, 15 min)`).
+- CLI smoke test: add/list/next/done all work; `next --energy low --minutes 20`
+  returned `3: Laundry (low, 15 min)`; `done 1` marked the task complete.
 
 ## Known gaps
 
